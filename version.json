@@ -3,7 +3,7 @@
   "versionName": "1.0.2",
   "apkUrl": "https://github.com/jpan11964/pes2013-jp/releases/download/v1.0.2/PES2013-JP-1.0.2.apk",
   "apkSize": 123323130,
-  "sha256": "c59ce28c75faf711d74145c4f1c071cf59894c5d3ae828acc50956b8673825b0",
+  "sha256": "5e61f24e27b8d1e3e92d0c8a6c508d010fe5770e3694f1b2d48d23b0aee0c0db",
   "notes_th": "• โหลดแพตช์ได้หลายตัวพร้อมกัน มี % บอก · กดพัก / โหลดต่อ / ยกเลิก\n• ปิดจอหรือออกจากแอปได้ ยังโหลดต่อเอง\n• ป้าย FPS เลือกได้ 4 อย่าง (FPS, ms, อุณหภูมิ CPU/แบต, เวลา, แบต %) · แก้บั๊กคำว่า BAT\n• แก้พื้นหลังใหม่ผิดภาพ",
   "notes_en": "• Download several patches at once, with % · pause / resume / cancel\n• Downloads keep going with the screen off or the app closed\n• FPS badge: pick up to 4 (FPS, ms, CPU/battery temp, clock, battery %) · fixed the \"BAT\" label\n• Fixed the new background showing the wrong part of the picture"
 }
