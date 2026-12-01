@@ -1,9 +1,9 @@
 {
-  "versionCode": 10003,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/jpan11964/pes2013-jp/releases/download/v1.0.1/PES2013-JP-1.0.1.apk",
-  "apkSize": 123314938,
-  "sha256": "ba7aa60bfaeeb7926dbbf6fa6d68aebca604a1895adf1a3f5b457fe32526504f",
-  "notes_th": "ป้าย FPS เลือกได้ 4 อย่าง (FPS, ms, อุณหภูมิ CPU/แบต, เวลา, แบต %, เชดเดอร์), พื้นหลังใหม่ (โด้), เพลงของฉันเล่นได้ทุกช่องและขึ้นชื่อเพลง, ไอคอนแอปใหม่, ป้ายสิทธิ์ไฟล์หายเองหลังอนุญาต",
-  "notes_en": "FPS badge: pick up to 4 items (FPS, ms, CPU/battery temp, clock, battery %, shaders), new background, your songs play in every slot with their names, new app icon, file-access notice clears after granting"
+  "versionCode": 10004,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/jpan11964/pes2013-jp/releases/download/v1.0.2/PES2013-JP-1.0.2.apk",
+  "apkSize": 123323130,
+  "sha256": "c59ce28c75faf711d74145c4f1c071cf59894c5d3ae828acc50956b8673825b0",
+  "notes_th": "• โหลดแพตช์ได้หลายตัวพร้อมกัน มี % บอก · กดพัก / โหลดต่อ / ยกเลิก\n• ปิดจอหรือออกจากแอปได้ ยังโหลดต่อเอง\n• ป้าย FPS เลือกได้ 4 อย่าง (FPS, ms, อุณหภูมิ CPU/แบต, เวลา, แบต %) · แก้บั๊กคำว่า BAT\n• แก้พื้นหลังใหม่ผิดภาพ",
+  "notes_en": "• Download several patches at once, with % · pause / resume / cancel\n• Downloads keep going with the screen off or the app closed\n• FPS badge: pick up to 4 (FPS, ms, CPU/battery temp, clock, battery %) · fixed the BAT label\n• Fixed the new background showing the wrong part of the picture"
 }
