@@ -1,9 +1,9 @@
 {
-  "versionCode": 10004,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/jpan11964/pes2013-jp/releases/download/v1.0.2/PES2013-JP-1.0.2.apk",
-  "apkSize": 123323130,
-  "sha256": "247b2762a35800f05da4ef694b0d7a51fc948d8566594dd05a10717bd3a695c8",
-  "notes_th": "• โหลดแพตช์ได้หลายตัวพร้อมกัน มี % บอก · กดพัก / โหลดต่อ / ยกเลิก\n• ปิดจอหรือออกจากแอปได้ ยังโหลดต่อเอง\n• ป้าย FPS เลือกได้ 4 อย่าง (FPS, ms, อุณหภูมิ CPU/แบต, เวลา, แบต %) · แก้บั๊กคำว่า BAT\n• แก้ภาพพื้นหลังใหม่",
-  "notes_en": "• Download several patches at once, with % · pause / resume / cancel\n• Downloads keep going with the screen off or the app closed\n• FPS badge: pick up to 4 (FPS, ms, CPU/battery temp, clock, battery %) · fixed the \"BAT\" label\n• Fixed the new background picture"
+  "versionCode": 10005,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/jpan11964/pes2013-jp/releases/download/v1.0.3/PES2013-JP-1.0.3.apk",
+  "apkSize": 123343610,
+  "sha256": "a6c386d8bd2b8f214b5099fcca541d47ef8e12537d7865a8228df23b583569a1",
+  "notes_th": "• เพิ่มปุ่มตรวจและซ่อมไฟล์เกม: โหลดเฉพาะไฟล์ที่เสีย ไม่ต้องโหลดใหม่ทั้งเกม\n• เพิ่มปุ่มลบเกม\n• ใช้โฟลเดอร์เกมเดิมจาก Moderno: เปิดแพตช์เดิมให้ทั้งหมด",
+  "notes_en": "• New Check & repair game files: fetches only the broken files, not the whole game\n• New Delete game button\n• Using an old Moderno game folder: all its patches are turned on"
 }
