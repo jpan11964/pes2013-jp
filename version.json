@@ -1,0 +1,9 @@
+{
+  "versionCode": 10003,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/jpan11964/pes2013-jp/releases/download/v1.0.1/PES2013-JP-1.0.1.apk",
+  "apkSize": 123310842,
+  "sha256": "98487e60d57c86812491a1337a14805d347b42c4cd7ba6d0c59110b9846477da",
+  "notes_th": "พื้นหลังใหม่ (โด้), เพลงของฉันเล่นได้ทุกช่องและขึ้นชื่อเพลง, ไอคอนแอปใหม่, ป้ายสิทธิ์ไฟล์หายเองหลังอนุญาต",
+  "notes_en": "New background, your songs play in every slot with their names, new app icon, file-access notice clears after granting"
+}
