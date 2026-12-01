@@ -5,5 +5,5 @@
   "apkSize": 123323130,
   "sha256": "c59ce28c75faf711d74145c4f1c071cf59894c5d3ae828acc50956b8673825b0",
   "notes_th": "• โหลดแพตช์ได้หลายตัวพร้อมกัน มี % บอก · กดพัก / โหลดต่อ / ยกเลิก\n• ปิดจอหรือออกจากแอปได้ ยังโหลดต่อเอง\n• ป้าย FPS เลือกได้ 4 อย่าง (FPS, ms, อุณหภูมิ CPU/แบต, เวลา, แบต %) · แก้บั๊กคำว่า BAT\n• แก้พื้นหลังใหม่ผิดภาพ",
-  "notes_en": "• Download several patches at once, with % · pause / resume / cancel\n• Downloads keep going with the screen off or the app closed\n• FPS badge: pick up to 4 (FPS, ms, CPU/battery temp, clock, battery %) · fixed the BAT label\n• Fixed the new background showing the wrong part of the picture"
+  "notes_en": "• Download several patches at once, with % · pause / resume / cancel\n• Downloads keep going with the screen off or the app closed\n• FPS badge: pick up to 4 (FPS, ms, CPU/battery temp, clock, battery %) · fixed the \"BAT\" label\n• Fixed the new background showing the wrong part of the picture"
 }
