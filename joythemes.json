@@ -1,3 +1,35 @@
 {
-  "themes": []
+  "themes": [
+    {
+      "id": "ps",
+      "name_th": "แบบ PS",
+      "name_en": "PS style",
+      "url": "https://raw.githubusercontent.com/jpan11964/pes2013-jp/main/joythemes/ps.zip",
+      "size": 345,
+      "sha256": "7e85d68071fcef2cc348b3d8231312b8e63bb54c867326e512f84261b56d2274",
+      "theme": {
+        "name_th": "แบบ PS",
+        "name_en": "PS style",
+        "style": "ps",
+        "colors": {
+          "a": "#4F6FB8",
+          "b": "#B83A45",
+          "x": "#A34E9E",
+          "y": "#3E9C6E",
+          "lt": "#2E7CA8",
+          "rt": "#A83440",
+          "lb": "#3A3F48",
+          "rb": "#3A3F48",
+          "c_tabela": "#4F6FB8",
+          "c_rasteiro": "#B83A45",
+          "c_alta": "#3E9C6E",
+          "c_cavadinha": "#A34E9E",
+          "c_colocado": "#A34E9E",
+          "pause": "#3A3F48",
+          "more": "#3A3F48",
+          "back": "#3A3F48"
+        }
+      }
+    }
+  ]
 }
