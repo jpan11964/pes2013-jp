@@ -30,6 +30,38 @@
           "back": "#3A3F48"
         }
       }
+    },
+    {
+      "id": "vgm",
+      "name_th": "แบบ VGM",
+      "name_en": "VGM style",
+      "url": "https://raw.githubusercontent.com/jpan11964/pes2013-jp/main/joythemes/vgm.zip",
+      "size": 329,
+      "sha256": "cd991e49b367fe1e5b34733bd2ae7e92deae23acb9e74f46c80d4d81992c62e2",
+      "theme": {
+        "name_th": "แบบ VGM",
+        "name_en": "VGM style",
+        "style": "vgm",
+        "colors": {
+          "a": "#4FD62B",
+          "b": "#E8223F",
+          "x": "#1E9BFF",
+          "y": "#F2CC0C",
+          "lt": "#2FA8E8",
+          "rt": "#2FA8E8",
+          "lb": "#2FA8E8",
+          "rb": "#2FA8E8",
+          "dpad": "#2FA8E8",
+          "c_tabela": "#2FA8E8",
+          "c_rasteiro": "#2FA8E8",
+          "c_alta": "#2FA8E8",
+          "c_cavadinha": "#2FA8E8",
+          "c_colocado": "#2FA8E8",
+          "pause": "#2FA8E8",
+          "more": "#2FA8E8",
+          "back": "#2FA8E8"
+        }
+      }
     }
   ]
 }
