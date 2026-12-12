@@ -5,8 +5,8 @@
       "name_th": "แบบ PS",
       "name_en": "PS style",
       "url": "https://raw.githubusercontent.com/jpan11964/pes2013-jp/main/joythemes/ps.zip",
-      "size": 345,
-      "sha256": "7e85d68071fcef2cc348b3d8231312b8e63bb54c867326e512f84261b56d2274",
+      "size": 348,
+      "sha256": "e4df768bc071ddeb0f9938fc4e478ba3d3edcf22721e90c957634b98af9610d0",
       "theme": {
         "name_th": "แบบ PS",
         "name_en": "PS style",
@@ -24,7 +24,7 @@
           "c_rasteiro": "#B83A45",
           "c_alta": "#3E9C6E",
           "c_cavadinha": "#A34E9E",
-          "c_colocado": "#A34E9E",
+          "c_colocado": "#C98A2E",
           "pause": "#3A3F48",
           "more": "#3A3F48",
           "back": "#3A3F48"
